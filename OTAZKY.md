@@ -230,3 +230,21 @@ Je potřeba si poslechnout a rozhodnout:
 Jsou to snímky z pohybující se kamery, takže nejsou tak ostré jako
 fotky z fotoaparátu. Pro web ale stačí a hlavně jsou vlastní a pravdivé.
 Až vzniknou pořádné fotky, stačí soubory nahradit — názvy zůstanou.
+
+---
+
+## G. Nový vzhled (22. 11. 2026) — co se NEZMĚNILO, i když poznámky říkají jinak
+
+Vzhled webu byl přepsán podle návrhu A (tmavý, průmyslový, úzké nadpisy).
+**Texty, odkazy ani pořadí sekcí se nezměnily** — web zůstal přesně takový,
+jaký schválil majitel. Při té příležitosti vyšly najevo dvě místa, kde se
+web liší od poznámek majitele z 1. 10. 2026:
+
+| # | Co | Stav |
+|---|---|---|
+| G1 | Úvodní text na homepage zmiňuje **„autoskel"** | V poznámkách majitele je text „…včetně pneumatik a autodoplňků" bez autoskel. Autoskla se navíc neřeší (A5). Nechat, nebo vyškrtnout? Je to jedno slovo v `HOME` v `build.py`. |
+| G2 | Sekce **„Katalogy v e-shopu"** na homepage zůstala | Poznámky majitele ji označují jako „pryč". Pozor: návod na /sortiment/vybaveni-servisu/ na ni odkazuje („Na úvodní stránce v části Katalogy v e-shopu…") — kdyby se sekce smazala, musí se přepsat i ten návod. |
+
+Do vzhledu přibyly jen tři ryze dekorativní prvky z návrhu: číslování pilířů
+(01, 02, 03), velký obrysový nápis „1997" v sekci „Kdo jsme" a červená dlaždice
+„LPG" u třetího pilíře. Žádný z nich nenese novou informaci.

@@ -55,20 +55,20 @@ KATALOGY_VYROBCU = {
     ],
 }
 def _ic(body):
-    return ('<svg class="ico" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" '
+    return ('<svg class="ico" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" '
             'stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">%s</svg>') % body
 
 IKONY = {
-    # brzdový kotouč se třmenem
-    "nahradni-dily": _ic('<circle cx="11" cy="12" r="8"/><circle cx="11" cy="12" r="2.5"/><path d="M11 4v3M11 17v3M3 12h3M16 12h3M5.3 6.3l2.1 2.1M14.6 15.6l2.1 2.1M5.3 17.7l2.1-2.1"/><path d="M19 6c1.6 1.6 2.5 3.7 2.5 6s-.9 4.4-2.5 6"/>'),
+    # brzdový kotouč
+    "nahradni-dily": _ic('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><circle cx="12" cy="6.6" r=".6"/><circle cx="12" cy="17.4" r=".6"/><circle cx="6.6" cy="12" r=".6"/><circle cx="17.4" cy="12" r=".6"/>'),
     # pneumatika
-    "pneumatiky": _ic('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/><path d="M12 3v4.5M12 16.5V21M3 12h4.5M16.5 12H21"/>'),
+    "pneumatiky": _ic('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v5M12 16v5M3 12h5M16 12h5"/>'),
     # klíč
-    "vybaveni-servisu": _ic('<path d="M14.5 4.5a4.5 4.5 0 0 0-4.2 6.1L3.5 17.4V20.5h3.1l1-1.6 1.6-.4.4-1.7 1.6-.4 1.4-1.4a4.5 4.5 0 0 0 5.9-5.6l-2.8 2.8-2.4-.6-.6-2.4 2.8-2.8a4.5 4.5 0 0 0-2-.4z"/>'),
-    # kanystr / kapka oleje
-    "chemie": _ic('<path d="M12 3.5c3 3.8 5.5 6.6 5.5 9.6a5.5 5.5 0 0 1-11 0c0-3 2.5-5.8 5.5-9.6z"/><path d="M9.5 14a2.6 2.6 0 0 0 2.5 2.4"/>'),
-    # rukavice / štít
-    "ochranne-prostredky": _ic('<path d="M12 3l7.5 2.8v5.6c0 4.4-3 7.9-7.5 9.6-4.5-1.7-7.5-5.2-7.5-9.6V5.8z"/><path d="M8.6 12.2l2.3 2.3 4.5-4.7"/>'),
+    "vybaveni-servisu": _ic('<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>'),
+    # kapka oleje
+    "chemie": _ic('<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/>'),
+    # štít
+    "ochranne-prostredky": _ic('<path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9 12l2.2 2.2L15.5 10"/>'),
 }
 
 FORM_MAIL = "gcar@gcar.cz"
@@ -181,8 +181,7 @@ def header(active):
 <div class="util">
   <div class="wrap">
     <span>Autodíly · Autoservis · LPG</span>
-    <span class="sep">Po–Pá 8:00–17:00</span>
-    <a href="mailto:gcar@gcar.cz">gcar@gcar.cz</a>
+    <span class="mono"><span class="hm">Po–Pá 8:00–17:00</span><a href="mailto:gcar@gcar.cz">gcar@gcar.cz</a></span>
   </div>
 </div>
 
@@ -191,31 +190,30 @@ def header(active):
     <a class="brand" href="/" aria-label="GCAR — domů">
       <img class="logo-light" src="/assets/img/logo.svg" alt="GCAR" width="200" height="58">
       <img class="logo-dark" src="/assets/img/logo-inverse.svg" alt="" width="200" height="58" aria-hidden="true">
-      <em>Jistá cesta k úspěchu</em>
+      <em>Jistá cesta <br>k úspěchu</em>
     </a>
     <nav class="main" aria-label="Hlavní navigace">%s
     </nav>
     <a class="btn btn-red nav-cta" href="%s">E-shop</a>
     <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Přepnout noční režim">
-      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-        <circle cx="12" cy="12" r="4.2"/>
-        <path d="M12 2.2v2.4M12 19.4v2.4M2.2 12h2.4M19.4 12h2.4M5.1 5.1l1.7 1.7M17.2 17.2l1.7 1.7M18.9 5.1l-1.7 1.7M6.8 17.2l-1.7 1.7"/>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
       </svg>
       <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M20.5 14.3A8.6 8.6 0 0 1 9.7 3.5a8.6 8.6 0 1 0 10.8 10.8z"/>
+        <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>
       </svg>
     </button>
-    <button class="burger" id="burger" aria-label="Otevřít menu" aria-expanded="false" aria-controls="mobmenu">
+    <button class="burger" id="burger" type="button" aria-label="Otevřít menu" aria-expanded="false" aria-controls="mobmenu">
       <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
     </button>
   </div>
+  <div class="mobmenu" id="mobmenu" hidden>
+    <nav aria-label="Hlavní menu">%s
+    </nav>
+    <a class="btn btn-red btn-lg" href="%s">E-shop</a>
+  </div>
 </header>
-
-<div class="mobmenu" id="mobmenu" hidden>
-  <nav aria-label="Hlavní menu">%s
-  </nav>
-  <a class="btn btn-red btn-lg" href="%s" style="width:100%%">E-shop</a>
-</div>
 """ % (nav_items, ESHOP, mob_items, ESHOP)
 
 
@@ -223,12 +221,12 @@ def footer():
     pobocky_html = ""
     for p in POBOCKY:
         pobocky_html += """
-      <div style="margin-bottom:18px">
-        <div style="color:var(--band-text);font-weight:600;margin-bottom:4px">%s</div>
-        <div>%s, %s</div>
-        <div style="margin-top:6px">%s</div>
-        <div><a href="mailto:%s">%s</a></div>
-      </div>""" % (
+        <div class="fbranch">
+          <b>%s</b>
+          <div>%s, %s</div>
+          <div>%s</div>
+          <div><a href="mailto:%s">%s</a></div>
+        </div>""" % (
             p["nazev"], p["ulice"], p["psc"],
             " · ".join('<a href="tel:%s">%s</a>' % (t, fmt_tel(t)) for t in p["tel"]),
             p["mail"], p["mail"])
@@ -248,9 +246,9 @@ def footer():
   </div>
   <button class="volani-btn" id="volani-btn" type="button"
           aria-expanded="false" aria-controls="volani-panel" aria-label="Zavolat na pobočku">
-    <svg class="ik-tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+    <svg class="ik-tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 1.9.6 2.8a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.8.6a2 2 0 0 1 1.7 2z"/>
+      <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>
     </svg>
     <svg class="ik-krizek" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
          stroke-linecap="round" aria-hidden="true">
@@ -263,8 +261,8 @@ def footer():
   <div class="wrap">
     <div class="fgrid">
       <div>
-        <img src="/assets/img/logo-inverse.svg" alt="GCAR">
-        <p style="margin:0">Náhradní díly, autoservis a LPG. Kroměříž a Staré Město.</p>
+        <img src="/assets/img/logo-inverse.svg" alt="GCAR" width="200" height="58">
+        <p>Náhradní díly, autoservis a LPG. Kroměříž a Staré Město.</p>
       </div>
       <div>
         <h4>Sortiment</h4>
@@ -385,7 +383,8 @@ document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
 <link rel="icon" href="/assets/img/favicon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 %s
-<link rel="preload" href="/assets/fonts/archivo-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/archivo-latin-ext-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="%s">
 <link rel="stylesheet" href="%s">
@@ -523,6 +522,18 @@ def eshop_box(text, popisek="Zobrazit v e-shopu"):
 </div>""" % (text, popisek)
 
 
+def kat_rows():
+    """Řádky sortimentu (homepage i /sortiment/). Popisek má jen první,
+    stejně jako dřív dlaždice se širokým polem."""
+    out = ""
+    for i, (slug, nazev, popis) in enumerate(KATEGORIE):
+        m = '<span class="m">%s</span>' % popis if i == 0 else ""
+        out += ('\n      <a class="svc-row" href="/sortiment/%s/">%s'
+                '<span class="svc-body"><span class="t disp">%s</span>%s</span></a>'
+                % (slug, IKONY[slug], nazev, m))
+    return out
+
+
 # --------------------------------------------------------------------------
 # HOMEPAGE
 # H1 i podtitulek doslova podle současného webu.
@@ -557,19 +568,37 @@ HOME = """<div class="hero">
   <div class="wrap">
     <div class="pillar-grid">
       <a class="pillar" href="https://eshop.gcar.cz/cs/katalog/tecdoc/osobni" target="_blank" rel="noopener">
-        <h2>Autodíly</h2>
-        <p>Díly na osobní a užitkové vozy i motorky, pneumatiky, oleje a nářadí. Objednávka do 16:45, zboží druhý den.</p>
-        <span class="go">Do e-shopu</span>
+        <div class="pimg">
+          <img src="/assets/img/foto/prodejna.jpg" alt="Prodejna náhradních dílů, regály a pult" width="1400" height="788" style="object-position:50% 55%">
+          <span class="pnum" aria-hidden="true">01</span>
+        </div>
+        <div class="ptxt">
+          <h2>Autodíly</h2>
+          <p>Díly na osobní a užitkové vozy i motorky, pneumatiky, oleje a nářadí. Objednávka do 16:45, zboží druhý den.</p>
+          <span class="go">Do e-shopu</span>
+        </div>
       </a>
       <a class="pillar" href="https://www.autoserviskromeriz.cz" target="_blank" rel="noopener">
-        <h2>Autoservis Kroměříž</h2>
-        <p>Servis a pneuservis, brzdy, převodovky, geometrie, klimatizace. Ceník je zveřejněný.</p>
-        <span class="go">Co v servisu uděláme</span>
+        <div class="pimg">
+          <img src="/assets/img/foto/dilna.jpg" alt="Dílna autoservisu se zvedákem a vozem" width="1400" height="788" style="object-position:50% 60%">
+          <span class="pnum" aria-hidden="true">02</span>
+        </div>
+        <div class="ptxt">
+          <h2>Autoservis Kroměříž</h2>
+          <p>Servis a pneuservis, brzdy, převodovky, geometrie, klimatizace. Ceník je zveřejněný.</p>
+          <span class="go">Co v servisu uděláme</span>
+        </div>
       </a>
       <a class="pillar" href="https://www.lpg-kromeriz.cz" target="_blank" rel="noopener">
-        <h2>LPG</h2>
-        <p>Montáže a přestavby na LPG, revize a servis.</p>
-        <span class="go">Přestavba na plyn</span>
+        <div class="pimg is-lpg" aria-hidden="true">
+          <span class="lpg-mark">LPG</span>
+          <span class="pnum">03</span>
+        </div>
+        <div class="ptxt">
+          <h2>LPG</h2>
+          <p>Montáže a přestavby na LPG, revize a servis.</p>
+          <span class="go">Přestavba na plyn</span>
+        </div>
       </a>
     </div>
   </div>
@@ -580,47 +609,33 @@ __VIDEO__
 
 <section class="about" id="o-nas">
   <div class="wrap">
-    <div><h2>Kdo jsme</h2></div>
+    <div class="about-year hm" aria-hidden="true">1997</div>
     <div>
-      <p>Od roku 1997 dovážíme a distribuujeme náhradní díly na osobní a užitkové vozy světových značek. Patříme k největším prodejcům v regionu.</p>
-      <p style="margin:0"><a class="btn btn-line" href="/o-nas/">Více o nás</a></p>
+      <h2>Kdo jsme</h2>
+      <p class="lead">Od roku 1997 dovážíme a distribuujeme náhradní díly na osobní a užitkové vozy světových značek.</p>
+      <p>Patříme k největším prodejcům v regionu.</p>
+      <p><a class="btn btn-line" href="/o-nas/">Více o nás</a></p>
     </div>
   </div>
 </section>
 
-<section id="sortiment">
+<section class="offer" id="sortiment">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="two-col">
       <div>
         <h2>Co nabízíme</h2>
+        <p class="offer-links"><a class="more" href="/sortiment/">Celý sortiment</a></p>
+        <img class="offer-img hm" src="/assets/img/foto/oleje.jpg" alt="Regály s oleji a autochemií na prodejně" width="1400" height="788" loading="lazy">
       </div>
-      <a class="more" href="/sortiment/">Celý sortiment</a>
-    </div>
-
-    <div class="cats">
-      <a class="cat is-wide" href="/sortiment/nahradni-dily/">
-        __IKONA_nahradni-dily__<h3>Náhradní díly</h3>
-        <p>Originální i aftermarketové díly na osobní a užitkové vozy.</p>
-      </a>
-      <a class="cat" href="/sortiment/pneumatiky/">
-        __IKONA_pneumatiky__<h3>Pneumatiky</h3>
-      </a>
-      <a class="cat" href="/sortiment/vybaveni-servisu/">
-        __IKONA_vybaveni-servisu__<h3>Vybavení servisů</h3>
-      </a>
-      <a class="cat" href="/sortiment/chemie/">
-        __IKONA_chemie__<h3>Chemie a oleje</h3>
-      </a>
-      <a class="cat" href="/sortiment/ochranne-prostredky/">
-        __IKONA_ochranne-prostredky__<h3>Ochranné prostředky</h3>
-      </a>
+      <div class="svc-list">__KAT_ROWS__
+      </div>
     </div>
   </div>
 </section>
 
 __ROZVOZ__
 
-<section id="katalogy" class="on-paper">
+<section id="katalogy" class="sec-sm">
   <div class="wrap">
     <div class="sec-head">
       <div>
@@ -634,7 +649,7 @@ __ROZVOZ__
   </div>
 </section>
 
-<section class="brands">
+<section class="brands sec-sm">
   <div class="wrap">
     <div class="sec-head">
       <div>
@@ -646,7 +661,7 @@ __ROZVOZ__
   </div>
 </section>
 
-<section id="sluzby">
+<section id="sluzby" class="sec-sm">
   <div class="wrap">
     <div class="sec-head"><div><h2>A ještě</h2></div></div>
     <div class="svc">
@@ -716,15 +731,7 @@ SORTIMENT = """<div class="prose" style="margin-bottom:36px">
 
 <div class="chips" style="margin-bottom:40px">__CHIPS__</div>
 
-<div class="cats" style="margin-bottom:40px">
-  <a class="cat is-wide" href="/sortiment/nahradni-dily/">
-    __IKONA_nahradni-dily__<h3>Náhradní díly</h3>
-    <p>Originální i aftermarketové díly na osobní a užitkové vozy.</p>
-  </a>
-  <a class="cat" href="/sortiment/pneumatiky/">__IKONA_pneumatiky__<h3>Pneumatiky</h3></a>
-  <a class="cat" href="/sortiment/vybaveni-servisu/">__IKONA_vybaveni-servisu__<h3>Vybavení servisů</h3></a>
-  <a class="cat" href="/sortiment/chemie/">__IKONA_chemie__<h3>Chemie a oleje</h3></a>
-  <a class="cat" href="/sortiment/ochranne-prostredky/">__IKONA_ochranne-prostredky__<h3>Ochranné prostředky</h3></a>
+<div class="svc-list sortiment-wide">__KAT_ROWS__
 </div>
 
 __ROZVOZ_INLINE__
@@ -1036,8 +1043,8 @@ VIDEO_MINI = """
           <source data-src="/assets/video/video-gcar.mp4" type="video/mp4">
         </video>
         <button class="prehrat" id="prehrat" type="button" aria-controls="video-gcar">
-          <span class="sipka" aria-hidden="true"></span>
-          <span class="popis">Přehrát video<small>50 s · cesta k nám</small></span>
+          <span class="prehrat-tl"><span class="sipka" aria-hidden="true"></span>Přehrát video</span>
+          <small>50 s · cesta k nám</small>
         </button>
       </figure>"""
 
@@ -1065,12 +1072,12 @@ def kontakt_body():
     return """<div class="kontakt-sloupec">
   <div>
     %s
-    <div style="background:var(--zinc-light);border-radius:4px;padding:18px 22px">
-      <strong style="font-size:15px">Otevírací doba</strong>
-      <p style="margin:6px 0 0;font-size:15px;color:var(--ink-soft)">%s</p>
+    <div class="hodiny">
+      <strong>Otevírací doba</strong>
+      <p>%s</p>
     </div>
 
-    <div class="prose" style="margin-top:28px">
+    <div class="prose">
       <h2>Fakturační údaje</h2>
       <p>GCAR services, s.r.o.<br>IČO 26946840<br>DIČ CZ26946840<br>Bankovní účet: 35-4227050297/0100 (KB Kroměříž)<br>Datová schránka: qfkpmws</p>
     </div>
@@ -1167,7 +1174,7 @@ def video_sekce():
     <div class="sec-head">
       <div>
         <h2>Podívejte se k nám</h2>
-        <p class="lede">Jak k nám do Kroměříže trefíte a co u nás najdete.</p>
+        <p class="lede hm">Jak k nám do Kroměříže trefíte a co u nás najdete.</p>
       </div>
     </div>
 
@@ -1178,8 +1185,8 @@ def video_sekce():
         <source data-src="/assets/video/video-gcar.mp4" type="video/mp4">
       </video>
       <button class="prehrat" id="prehrat" type="button" aria-controls="video-gcar">
-        <span class="sipka" aria-hidden="true"></span>
-        <span class="popis">Přehrát video<small>50 sekund · bez komentáře</small></span>
+        <span class="prehrat-tl"><span class="sipka" aria-hidden="true"></span>Přehrát video</span>
+        <small>50 sekund · bez komentáře</small>
       </button>
     </figure>
   </div>
@@ -1332,6 +1339,7 @@ def render(page):
     body = body.replace("__FOTKA_AREAL__", fotka("prodejna-zvenku", "Areál pobočky v Kroměříži"))
     body = body.replace("__FOTKA_DILNA__", fotka("dilna", "Dílna autoservisu v Kroměříži"))
     body = body.replace("__FOTKA_OLEJE__", fotka("oleje", "Část sortimentu olejů a autochemie na prodejně"))
+    body = body.replace("__KAT_ROWS__", kat_rows())
     body = body.replace("__ROZVOZ_INLINE__", rozvoz_sekce(uvnitr_sekce=True))
     body = body.replace("__ROZVOZ__", rozvoz_sekce())
     body = body.replace("__CHIPS__", chips(DILY_CHIPS))
@@ -1348,7 +1356,7 @@ def render(page):
     body = body.replace("__TEL__", POBOCKY[0]["tel"][0])
 
     if page["head"]:
-        body = page["head"] + '\n<section>\n  <div class="wrap">\n' + body + "\n  </div>\n</section>\n"
+        body = page["head"] + '\n<section class="sub">\n  <div class="wrap">\n' + body + "\n  </div>\n</section>\n"
 
     html = layout(page["title"], page["desc"], body, page["active"],
                   "/" + page["path"].replace("index.html", ""))
