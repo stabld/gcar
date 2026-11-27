@@ -641,7 +641,9 @@ footer a:hover{color:#fff;text-decoration:underline}
   .svc-row{padding:16px 14px;gap:14px}
   .svc-row .t{font-size:26px}
   .svc-row::after{font-size:20px}
-  .brandrow{--cols:2}
+  .brandrow{--cols:4;--gap:10px}
+  .znacka{height:80px;padding:12px}
+  .znacka.is-text,.brandrow .is-text{font-size:17px}
   .katalogy{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
   .katalog{padding:18px 16px}
   .katalog h3{font-size:22px;margin-bottom:0}
@@ -681,7 +683,9 @@ footer a:hover{color:#fff;text-decoration:underline}
   .finder input::placeholder{font-size:14.5px}
   .finder button{height:52px}
   .rozvoz-grid{grid-template-columns:minmax(0,1fr);gap:12px}
-  .brandrow{--gap:12px}
+  .brandrow{--cols:3;--gap:8px}
+  .znacka{height:64px;padding:10px}
+  .znacka.is-text,.brandrow .is-text{font-size:15px}
 }
 
 @media print{
