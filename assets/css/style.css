@@ -391,7 +391,8 @@ section.sub{padding:clamp(40px,5vw,72px) 0}
 
 /* ---------- značky ---------- */
 .brands{background:var(--bg1);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.brandrow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.brandrow{--cols:6;--gap:16px;display:flex;flex-wrap:wrap;justify-content:center;gap:var(--gap)}
+.brandrow .znacka{flex:0 0 calc((100% - (var(--cols) - 1) * var(--gap)) / var(--cols))}
 .znacka{
   background:#EEF1F6;border:1px solid var(--line);height:112px;box-sizing:border-box;padding:20px;
   display:flex;align-items:center;justify-content:center;
@@ -601,7 +602,7 @@ footer a:hover{color:#fff;text-decoration:underline}
 @media (max-width:1100px){
   .hero .wrap,.two-col,.about .wrap{grid-template-columns:minmax(0,1fr);gap:40px}
   .hero h1{font-size:clamp(44px,8vw,84px)}
-  .brandrow{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .brandrow{--cols:3}
   .katalogy{grid-template-columns:repeat(3,minmax(0,1fr))}
   .fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .list-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -640,8 +641,7 @@ footer a:hover{color:#fff;text-decoration:underline}
   .svc-row{padding:16px 14px;gap:14px}
   .svc-row .t{font-size:26px}
   .svc-row::after{font-size:20px}
-  .brandrow{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .brandrow .znacka:last-child:nth-child(odd){grid-column:1 / -1}
+  .brandrow{--cols:2}
   .katalogy{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
   .katalog{padding:18px 16px}
   .katalog h3{font-size:22px;margin-bottom:0}
@@ -681,7 +681,7 @@ footer a:hover{color:#fff;text-decoration:underline}
   .finder input::placeholder{font-size:14.5px}
   .finder button{height:52px}
   .rozvoz-grid{grid-template-columns:minmax(0,1fr);gap:12px}
-  .brandrow{gap:12px}
+  .brandrow{--gap:12px}
 }
 
 @media print{

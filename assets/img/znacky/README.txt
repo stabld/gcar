@@ -14,15 +14,17 @@ Musí sedět přesně, jinak se logo nenačte:
     elf          →  elf.svg       nebo  elf.png
     ks-tools     →  ks-tools.svg  nebo  ks-tools.png
     thule        →  thule.svg     nebo  thule.png
+    boll         →  boll.svg      nebo  boll.png
+    as-pl        →  as-pl.svg     nebo  as-pl.png
+    ath-heinl    →  ath-heinl.svg nebo  ath-heinl.png
+    amtra        →  amtra.svg     nebo  amtra.png
+    atas         →  atas.svg      nebo  atas.png
+    energy       →  energy.svg    nebo  energy.png
 
-STAV: všech pět log je nahraných (castrol.png, total.png, elf.svg,
-ks-tools.svg, thule.png). Elf a KS Tools jsou vektorové, zbylé tři
-rastrové — při větším zvětšení budou o něco měkčí.
-
-Na webu je zatím jen těchto pět — značky, které pozná i laik. Pruh
-s deseti jmény, z nichž půlku nikdo nezná, nedělá dojem, spíš zmatek.
-BOLL, AMTRA, ATAS, Energy a ATH Heinl zůstávají v e-shopu. Kdyby se
-jejich loga někdy objevila, dopíší se do seznamu ZNACKY v build.py.
+STAV (27. 11. 2026): pruh rozšířen na všechny větší prodávané značky.
+Nahraná loga: castrol.png, total.png, elf.svg, ks-tools.svg, thule.png,
+boll.svg, as-pl.png, ath-heinl.svg, amtra.png.
+CHYBÍ: atas a energy — zatím se místo loga ukazuje název (viz níže).
 
 Web nejdřív zkusí .svg, pak .png. Když nenajde ani jedno, nechá na tom
 místě název značky. Nic se tím nerozbije, takže můžeš doplňovat postupně.
@@ -91,3 +93,19 @@ total.png   Dodaný soubor měl zapečenou šachovnici z webu, odkud
 
 castrol.png Průhlednost už měl, stačil ořez. Bílý podklad uvnitř
             tahu je součást loga, ten tam patří.
+
+boll.svg    Staženo z hlavičky boll.pl. Tam je bílé (na tmavém pozadí),
+            přebarveno na firemní zelenou BOLL (#00A550).
+
+ath-heinl.svg  Staženo z ath-heinl.de. Nápis „ATH-Heinl" byl bílý,
+            přebarven na černou, aby byl vidět na světlé dlaždici.
+
+as-pl.png   Staženo z as-pl.com. Jen 186 × 75 px — kdyby se sehnalo SVG
+            nebo větší PNG, bude ostřejší.
+
+amtra.png   Staženo z amtra.pl (logo „Grupa Amtra"). SVG na jejich webu
+            je výroční varianta „30 lat", proto PNG.
+
+atas, energy  Logo nenalezeno. Nebylo jisté, o kterého výrobce jde
+            (atas.cz je ATAS elektromotory Náchod — nejspíš ne). Doplnit
+            soubor sem, objeví se samo.

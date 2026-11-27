@@ -1100,9 +1100,8 @@ CTYRISTOCTYRI = """<div class="prose" style="text-align:center;margin:0 auto;pad
 
 
 # ==========================================================================
-# Na webu jsou jen značky, které pozná i laik — pruh s deseti jmény,
-# z nichž půlku nikdo nezná, nedělá dojem, spíš zmatek. Ostatní
-# (BOLL, AMTRA, ATAS, Energy, ATH Heinl) zůstávají v e-shopu.
+# Všechny větší značky, které prodáváme (rozšířeno 27. 11. 2026 —
+# dřív tu bylo jen pět, které pozná i laik).
 # Druhá položka je název souboru s logem ve složce /assets/img/znacky/.
 # Dokud soubor neexistuje, vypíše se místo loga název — web se nerozbije.
 # Nejlepší je SVG, jinak PNG s průhledným pozadím, výška aspoň 120 px.
@@ -1112,6 +1111,12 @@ ZNACKY = [
     ("Elf", "elf"),
     ("KS Tools", "ks-tools"),
     ("Thule", "thule"),
+    ("BOLL", "boll"),
+    ("AS-PL", "as-pl"),
+    ("ATH-Heinl", "ath-heinl"),
+    ("AMTRA", "amtra"),
+    ("ATAS", "atas"),
+    ("Energy", "energy"),
 ]
 
 
