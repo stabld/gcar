@@ -18,13 +18,11 @@ Musí sedět přesně, jinak se logo nenačte:
     as-pl        →  as-pl.svg     nebo  as-pl.png
     ath-heinl    →  ath-heinl.svg nebo  ath-heinl.png
     amtra        →  amtra.svg     nebo  amtra.png
-    atas         →  atas.svg      nebo  atas.png
-    energy       →  energy.svg    nebo  energy.png
 
 STAV (27. 11. 2026): pruh rozšířen na všechny větší prodávané značky.
 Nahraná loga: castrol.png, total.png, elf.svg, ks-tools.svg, thule.png,
 boll.svg, as-pl.png, ath-heinl.svg, amtra.png.
-CHYBÍ: atas a energy — zatím se místo loga ukazuje název (viz níže).
+ATAS a Energy byly z pruhu na přání odebrány (logo se nenašlo).
 
 Web nejdřív zkusí .svg, pak .png. Když nenajde ani jedno, nechá na tom
 místě název značky. Nic se tím nerozbije, takže můžeš doplňovat postupně.
@@ -106,6 +104,3 @@ as-pl.png   Staženo z as-pl.com. Jen 186 × 75 px — kdyby se sehnalo SVG
 amtra.png   Staženo z amtra.pl (logo „Grupa Amtra"). SVG na jejich webu
             je výroční varianta „30 lat", proto PNG.
 
-atas, energy  Logo nenalezeno. Nebylo jisté, o kterého výrobce jde
-            (atas.cz je ATAS elektromotory Náchod — nejspíš ne). Doplnit
-            soubor sem, objeví se samo.

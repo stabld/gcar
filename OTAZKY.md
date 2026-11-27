@@ -181,7 +181,7 @@ Zóna zůstane stejná, DNSSEC zůstane platný.
 - [ ] **Mapy** obou poboček
 - [x] ~~Texty podstránek~~ — napsané, ale jako odborný obsah o oboru (viz C8a). Původní znění z gcar.cz stále nemám.
 - [x] ~~Čísla o rozvozu~~ — doplněno
-- [ ] **Soubory log značek** — 27. 11. 2026 pruh rozšířen na 11 značek, 9 log nahráno. Chybí **ATAS** a **Energy** (který výrobce to přesně je?)
+- [ ] **Soubory log značek** — 27. 11. 2026 pruh rozšířen na 9 značek, všechna loga nahraná. ATAS a Energy odebrány (logo se nenašlo).
 - [ ] **Odkazy na obchodní podmínky a ochranu osobních údajů**
 - [ ] **Sociální sítě** — existují účty?
 

@@ -1115,8 +1115,6 @@ ZNACKY = [
     ("AS-PL", "as-pl"),
     ("ATH-Heinl", "ath-heinl"),
     ("AMTRA", "amtra"),
-    ("ATAS", "atas"),
-    ("Energy", "energy"),
 ]
 
 
