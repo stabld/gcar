@@ -701,6 +701,53 @@ footer a:hover{color:#fff;text-decoration:underline}
   .znacka.is-text,.brandrow .is-text{font-size:15px}
 }
 
+/* ---------- mobil: jednotná typografická škála ----------
+   Na telefonu měl každý blok vlastní velikost (nadpisy 34–40 px,
+   úvodní texty 17–22 px). Tady je jedna sada pro celý web. */
+@media (max-width:760px){
+  body{font-size:16px}
+  section{padding:48px 0}
+  section.sub{padding:32px 0 44px}
+  /* nadpisy sekcí */
+  h2,.sec-head h2,.sec-sm .sec-head h2,.about h2,.offer h2,.rozvoz h2,
+  .rozvoz.is-inline h2,.historie summary h2{font-size:34px}
+  .prose h2,.vyrobci h2{font-size:26px}
+  h3,.historie h3,.navod-text h3{font-size:22px}
+  .page-head h1{font-size:clamp(36px,10.5vw,46px)}
+  .sec-head{margin-bottom:22px}
+  .sec-head .more{margin-left:0}
+  .about h2,.offer h2{margin-bottom:16px}
+  .rozvoz .sec-head{margin-bottom:24px}
+  .rozvoz h2{margin-bottom:12px}
+  /* úvodní a běžné texty */
+  .lede,.sec-head .lede,.rozvoz .lede,.page-head .lede{font-size:17px;line-height:1.5}
+  .sec-head .lede{margin-top:10px}
+  .about p.lead{font-size:18px}
+  .about p,.prose p,.prose li,.note p,.hodiny p,.ccard address,.branch address,
+  .svc-row .m,.rozvoz-card p,.brands-note,.vyrobci-lede{font-size:16px}
+  .rozvoz-note{font-size:16px;margin-top:20px}
+  .about p:last-child{margin-top:22px}
+  .brands-note{margin-top:16px}
+  .btn{font-size:16px}
+  /* karty a řádky */
+  .pillar h2{font-size:28px}
+  .ptxt{padding:18px 20px}
+  .svc-row .t{font-size:24px}
+  .svc-row .m{margin-top:4px}
+  .katalog h3{font-size:20px}
+  .svc h3{font-size:20px}
+  .rozvoz-card{padding:20px 22px}
+  .rozvoz-card b,.rozvoz.is-inline .rozvoz-card b{font-size:40px;margin-bottom:8px}
+  .rozvoz-grid{gap:10px}
+  .historie .rok{font-size:28px}
+  .vyrobce b{font-size:20px}
+  .offer-links{margin-bottom:12px}
+  .vyrobci{margin-top:40px}
+  /* patička */
+  .fpravni{gap:0 22px;margin-top:24px}
+  .fbottom{gap:0 18px}
+}
+
 @media print{
   .util,.burger,.mobmenu,.volani,.finder,nav.main,#nacitani{display:none !important}
   body{background:#fff}
