@@ -243,6 +243,7 @@ section.sub{padding:clamp(40px,5vw,72px) 0}
   font:600 17px var(--body);cursor:pointer;
 }
 .finder button:hover{filter:brightness(.9)}
+.finder .lupa{display:none}
 .finder-note{margin:0 0 20px;font-size:17px;color:var(--dmuted)}
 .finder-note a{color:#fff;font-weight:600;border-bottom:2px solid var(--acc);padding-bottom:2px}
 .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin:0}
@@ -678,10 +679,22 @@ footer a:hover{color:#fff;text-decoration:underline}
   .prehrat small{font-size:13px;padding:8px 10px}
 }
 @media (max-width:560px){
-  .finder{flex-direction:column;gap:10px}
-  .finder input{border-right:2px solid #fff;height:52px;font-size:16px}
-  .finder input::placeholder{font-size:14.5px}
-  .finder button{height:52px}
+  .hero .wrap{padding-top:28px;padding-bottom:48px}
+  .hero h1{font-size:clamp(38px,11vw,50px);margin-bottom:16px}
+  .hero .lede{font-size:16.5px;line-height:1.5;margin-bottom:22px}
+  .hero .lede strong{font-weight:500}
+  .finder{margin-bottom:12px}
+  .finder input{height:52px;font-size:16px;padding:0 10px}
+  .finder input::placeholder{font-size:min(14px,3.4vw)}
+  .finder button{height:52px;width:56px;padding:0;flex:0 0 auto;display:flex;align-items:center;justify-content:center}
+  .finder .lupa{display:block}
+  .finder .finder-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .finder-note{font-size:15.5px;margin-bottom:22px}
+  .hero-cta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+  .hero-cta .btn{min-height:50px;padding:10px 6px;font-size:min(15.5px,4vw);gap:6px;white-space:nowrap}
+  .branches .tels{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+  .branches .tels a{padding:0 6px;font-size:min(17px,4.4vw);justify-content:center}
+  .hero-cta .ikona-prehrat{border-left-width:11px;border-top-width:7px;border-bottom-width:7px}
   .rozvoz-grid{grid-template-columns:minmax(0,1fr);gap:12px}
   .brandrow{--cols:3;--gap:8px}
   .znacka{height:64px;padding:10px}

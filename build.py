@@ -546,7 +546,7 @@ HOME = """<div class="hero">
 
       <form class="finder" id="hledani" data-base="__SEARCH__" role="search">
         <input name="q" type="search" placeholder="Hledat díl, značku nebo katalogové číslo" aria-label="Hledat v e-shopu" required>
-        <button type="submit">Hledat</button>
+        <button type="submit"><svg class="lupa" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span class="finder-t">Hledat</span></button>
       </form>
       <noscript><p class="finder-note"><a href="__ESHOP__">Přejít do e-shopu a hledat tam</a></p></noscript>
       <p class="finder-note">Nevíte si rady? <a href="tel:__TEL__">Zavolejte na __TELF__</a>.</p>
