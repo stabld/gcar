@@ -762,7 +762,7 @@ footer a:hover{color:#fff;text-decoration:underline}
 .hero .branch{background:var(--d1);border:1px solid var(--dline);border-top:3px solid var(--acc)}
 .hero .branches .hours{background:none;border:0;padding:0}
 @media (min-width:901px){
-  .hero .wrap{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 56px;padding-top:24px;padding-bottom:20px;align-content:center}
+  .hero .wrap{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 56px;padding-top:24px;padding-bottom:20px;grid-template-rows:1fr auto}
   .hero .wrap>div:first-child{position:relative;z-index:1}
   .hero h1{font-size:clamp(36px,min(4.2vw,6.6vh),60px);margin-bottom:clamp(10px,1.8vh,20px)}
   .hero .lede{margin-bottom:clamp(10px,1.8vh,18px)}
@@ -773,16 +773,16 @@ footer a:hover{color:#fff;text-decoration:underline}
   /* fotka leží za obsahem vpravo a k okrajům mizí do tmy; výška končí nad pobočkami */
   .hero::before{
     animation:none;opacity:1;top:0;right:max(0px,calc(50% - 700px));
-    height:calc((100% - 305px) * 1.18);width:auto;max-width:68%;aspect-ratio:1932/1320;
+    height:calc((100% - 235px) * 1.18);width:auto;max-width:68%;aspect-ratio:1932/1320;
     background:linear-gradient(90deg,#0B101A 0,rgba(11,16,26,.7) 16%,rgba(11,16,26,.15) 32%,rgba(11,16,26,.1) 88%,#0B101A 100%),
       linear-gradient(180deg,transparent 84%,#0B101A 100%),url("/assets/img/foto/servis-siroka.jpg") center/cover;
   }
 }
 @media (min-width:901px){.hero + .pillars{margin-top:0;padding-top:24px}}
-@media (min-width:901px) and (max-height:760px){.hero::before{height:calc((100% - 220px) * 1.18)}}
+@media (min-width:901px) and (max-height:760px){.hero::before{height:calc((100% - 190px) * 1.18)}}
 /* úvod se na počítači vejde celý na první obrazovku (126 px = horní lišta a hlavička) */
 @media (min-width:901px) and (min-height:600px){
-  .hero .wrap{min-height:min(calc(100vh - 126px),820px);min-height:min(calc(100svh - 126px),820px)}
+  .hero .wrap{min-height:calc(100vh - 126px);min-height:calc(100svh - 126px)}
 }
 /* nízké obrazovky (notebooky) — všechno o kousek menší */
 @media (min-width:901px) and (max-height:760px){
