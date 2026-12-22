@@ -753,3 +753,28 @@ footer a:hover{color:#fff;text-decoration:underline}
   body{background:#fff}
   header{position:static}
 }
+
+/* ---------- úvod: budova GCAR jako pozadí, vidět celá garáž ---------- */
+.hero{background:var(--d0)}
+.hero::after{display:none}
+@media (min-width:901px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:28px}
+  .hero .wrap>div:first-child{position:relative;z-index:1;min-height:560px}
+  .hero .branches{grid-column:1/-1;grid-row:2;display:grid;grid-template-columns:1fr 1fr;position:relative;z-index:1}
+  .hero .branches .hours{grid-column:1/-1}
+  /* fotka leží za obsahem vpravo a k okrajům mizí do tmy */
+  .hero::before{
+    animation:none;opacity:1;top:0;right:max(0px,calc(50% - 760px));width:min(70%,930px);height:auto;aspect-ratio:1932/1320;
+    background:linear-gradient(90deg,#0B101A 0,rgba(11,16,26,.75) 18%,rgba(11,16,26,.18) 34%,rgba(11,16,26,.12) 86%,#0B101A 100%),
+      linear-gradient(180deg,transparent 82%,#0B101A 100%),url("/assets/img/foto/servis-siroka.jpg") center/cover;
+  }
+}
+@media (max-width:900px){
+  .hero::before{display:none}
+  .hero{background:linear-gradient(180deg,transparent 0,transparent 200px,rgba(11,16,26,.55) 270px,rgba(11,16,26,.93) 334px,#0B101A 345px),url("/assets/img/foto/servis-budova.jpg") 50% 0/100% auto no-repeat var(--d0)}
+  .hero .wrap{padding-top:61vw}
+}
+@media (min-width:600px) and (max-width:900px){
+  .hero{background-size:600px auto}
+  .hero .wrap{padding-top:390px}
+}
